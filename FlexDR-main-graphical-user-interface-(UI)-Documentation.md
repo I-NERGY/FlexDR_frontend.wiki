@@ -64,9 +64,13 @@ By selecting the desired cluster profile in the drop-down menu **(1)**, users ar
 
 By clicking the **EDIT** button in the previous, [**"Clusters Profile page"**](https://gitlab.epu.ntua.gr/i-nergy/consumption-flexibility-prediction-dashboard/-/wikis/FlexDR-main-graphical-user-interface-(UI)-Wiki#clusters-profile-page), the users are navigated to a new page where they are able to modify the text inputs of the areas related to the cluster profile and its associated recommendation, as illustrated below.
 
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/4ad2a6ac-5fc3-4c2a-af15-cfbf514de2cb)
+
 ## Add Cluster page
 
 When users try to create a new cluster profile by using the **ADD NEW** button in the [**"Clusters Profile page"**](https://gitlab.epu.ntua.gr/i-nergy/consumption-flexibility-prediction-dashboard/-/wikis/FlexDR-main-graphical-user-interface-(UI)-Wiki#clusters-profile-page), they will be navigated to this page, where the form shown below is displayed. At this point users should choose one of the existing clustering models which will form the basis for this configuration. In this manner, the load profiles (clusters) that are identified by the selected model will be retrieved and be available for selection for this profile.
+
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/e5577ffb-69f7-41ce-a93d-df7b6add99d6)
 
 ## Assignments page
 
@@ -80,7 +84,7 @@ This page showcases the predictions in a tabular format, with columns including:
 * The predicted load profile (cluster).
 * A short description of the matched cluster profile.
 
-![Assignments page](uploads/4489825468d333516886602ee5c51b38/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/b0aa22f4-586f-4ae8-a202-fa9495f06187)
 
 Users can conduct a thorough examination of a specific assignment by utilizing the **DETAILS** button.
 
@@ -90,12 +94,18 @@ The details corresponding to an assignment contains:
 * Smart Meter's Details
 * Matched Cluster Profile Details
 
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/d8af6dee-ae53-451c-8d9e-8858f5a1092b)
+
+
 ## Daily Tip page
 
 This page aims to provide the user interface where the **Consumers** involved in the VPP are able to see the FlexDR’s recommendation, in order to consider taking an action towards enhancing the network’s flexibility.
+
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/07f04c0c-3d65-43db-b6d6-ffbe457c6f6d)
+
 
 ## User Profile
 
 In this page all the information about the user is enlisted. This information derive from the platform's integration with the project's Security Framework and contain the **username**, the **user roles**, and the **name** of the user.
 
-![User Profile](uploads/2421239e2f5a1abf146d8c80a90ac2e4/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/ca6e847b-5d9d-4ef1-a0b6-5479d14fb91a)
