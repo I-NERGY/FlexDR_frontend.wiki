@@ -26,8 +26,7 @@ Before proceeding to the User Interface, a table presenting the pages each user 
 
 This front-end application is fully integrated with **I-NERGY's Security Framework**, which is based on **Keycloak**, an open-source identity and access management solution. Thus, upon trying to access the platform without being logged-in, it automatically navigates the users to the common sign-in page (as illustrated below) created for the needs of the project.
 
-![Sign-In Page](https://gitlab.epu.ntua.gr/i-nergy/ecp_dashboard/-/wikis/uploads/134696ef3b121bb2cdb326cf15485e9e/image.png)
-
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/66e30a8f-5198-45e2-b762-f3848d64bc24)
 ## Homepage
 
 After successful login, users will land on the homepage. Using the side menu users have the option to navigate, depending on their role, to the following pages: **a) Homepage**, **b) Clusters profiles**, **c) Smart meters**, **d) Assignments**, **e) Daily Tip**, **f) My Profile** as well as to use the **Sign Out** tab to log out. The aforementioned pages, as well as the page-role-policies are described below.
