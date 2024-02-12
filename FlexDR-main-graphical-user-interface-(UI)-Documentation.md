@@ -56,7 +56,7 @@ In case users need to make modifications to any of the smart meter's information
 
 This page offers **Administrators** and **Energy Experts** the ability to create new cluster profiles or modify existing ones. The concept behind a cluster profile is to group together multiple load profiles identified by the AI model. If similarities exist between these profiles, Energy Experts, based on their expertise, can simplify and merge the load profiles for better management and analysis.
 
-![Clusters Profile page](uploads/aa49572bc95d5de76054e91f2a3acc21/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/ee597e84-fece-4066-a29c-7e8b993cfdd4)
 
 By selecting the desired cluster profile in the drop-down menu **(1)**, users are able to see its description **(3)** where usually the rationale behind grouping the load profiles (clusters) identified by the algorithm is described. Users can expand the clusters areas to preview their load curves. The last section **(4)** of the page includes the suitable recommendation for this cluster profile. Users are able at this stage to use one of the action buttons **(2)** to **remove**, **edit** or **add** a new cluster profile.
 
