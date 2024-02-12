@@ -108,3 +108,8 @@ This page aims to provide the user interface where the **Consumers** involved in
 In this page all the information about the user is enlisted. This information derive from the platform's integration with the project's Security Framework and contain the **username**, the **user roles**, and the **name** of the user.
 
 ![User Profile page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/ca6e847b-5d9d-4ef1-a0b6-5479d14fb91a)
+
+## Deployment Instructions
+
+For instructions regarding the deployment of the **FlexDR** UI, please refer to the [README.md](https://github.com/I-NERGY/FlexDR_frontend) file.
+
