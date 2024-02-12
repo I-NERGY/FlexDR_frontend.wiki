@@ -31,6 +31,8 @@ This front-end application is fully integrated with **I-NERGY's Security Framewo
 
 After successful login, users will land on the homepage. Using the side menu users have the option to navigate, depending on their role, to the following pages: **a) Homepage**, **b) Clusters profiles**, **c) Smart meters**, **d) Assignments**, **e) Daily Tip**, **f) My Profile** as well as to use the **Sign Out** tab to log out. The aforementioned pages, as well as the page-role-policies are described below.
 
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/1c5fe66e-11ed-405c-95fd-0089ca692ff6)
+
 ## Smart meters page
 
 Users with access to the smart meters page include both **Administrators** and **Energy Experts**. On this page users can view the smart meters involved in the VPP along with information of their type. Specifically, information available for smart meters includes (as illustrated below):
@@ -40,15 +42,15 @@ Users with access to the smart meters page include both **Administrators** and *
 * **Production**: Smart meter’s nominal generation power capacity in KW
 * **Type**: Smart meter’s installation category
 
-![Smart meters page](uploads/d3199d075c6a9eec552f3aa31d5b69bf/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/5dd52282-e381-4841-a3c7-4de3d9c2acb3)
 
 By expanding the **_Add new Smart Meter_** area (illustrated below) users are able to register a new smart meter in **FlexDR** by filling in the Smart Meter’s details in the displayed form.
 
-![Add new Smart Meter](uploads/fb9030830b383fe2e72ef326019d2364/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/06068a5b-88bf-45da-8e67-b060495d1b6b)
 
 In case users need to make modifications to any of the smart meter's information or remove it, they can achieve this through the **_EDIT_** and **_DELETE_** buttons, respectively. Moreover, if users wish to access the next day's predicted load profile for a smart meter, they can utilize the **_DAY AHEAD_** button, as illustrated below. The information presented follows the layout described in the following [**"Assignments page"**](https://gitlab.epu.ntua.gr/i-nergy/consumption-flexibility-prediction-dashboard/-/wikis/FlexDR-main-graphical-user-interface-(UI)-Wiki#assignments-page).
 
-![Day Ahead](uploads/10aae8ccd10b50f1c2a5b31418cf4496/image.png)
+![image](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/8aaee9d8-6868-4f27-a481-b90d3924b27c)
 
 ## Clusters Profile page
 
