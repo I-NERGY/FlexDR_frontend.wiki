@@ -16,8 +16,8 @@ Before proceeding to the User Interface, a table presenting the pages each user 
 
 | User Role | Pages |
 |-----------|-------|
-| Administrator | [Homepage](#homepage), [Clusters Profiles (and sub-pages)](#clusters-profile-page), [Smart Meters (and sub-pages)](#smart-meters-page), [Assignments](#assignments-page), [Daily Tip](#daily-tip-page), [Profile](#user-profile) |
-| Energy Expert | [Homepage](#homepage), [Clusters Profiles (and sub-pages)](#clusters-profile-page), [Smart Meters (and sub-pages)](#smart-meters-page), [Assignments](#assignments-page), [Profile](#user-profile) |
+| Administrator | [Homepage](#homepage), [Load Profiles (and sub-pages)](#clusters-profile-page), [Smart Meters (and sub-pages)](#smart-meters-page), [Assignments](#assignments-page), [Daily Tip](#daily-tip-page), [Profile](#user-profile) |
+| Energy Expert | [Homepage](#homepage), [Load Profiles (and sub-pages)](#clusters-profile-page), [Smart Meters (and sub-pages)](#smart-meters-page), [Assignments](#assignments-page), [Profile](#user-profile) |
 | Consumer | [Homepage](#homepage), [Daily Tip](#daily-tip-page), [Profile](#user-profile) |
 
 # User Interface (UI)
@@ -30,7 +30,7 @@ This front-end application is fully integrated with **I-NERGY's Security Framewo
 
 ## Homepage
 
-After successful login, users will land on the homepage. Using the side menu users have the option to navigate, depending on their role, to the following pages: **a) Homepage**, **b) Clusters profiles**, **c) Smart meters**, **d) Assignments**, **e) Daily Tip**, **f) My Profile** as well as to use the **Sign Out** tab to log out. The aforementioned pages, as well as the page-role-policies are described below.
+After successful login, users will land on the homepage. Using the side menu users have the option to navigate, depending on their role, to the following pages: **a) Homepage**, **b) Load profiles**, **c) Smart meters**, **d) Assignments**, **e) Daily Tip**, **f) My Profile** as well as to use the **Sign Out** tab to log out. The aforementioned pages, as well as the page-role-policies are described below.
 
 ![Homepage](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/1c5fe66e-11ed-405c-95fd-0089ca692ff6)
 
@@ -53,29 +53,30 @@ In case users need to make modifications to any of the smart meter's information
 
 ![Day Ahead](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/8aaee9d8-6868-4f27-a481-b90d3924b27c)
 
-## Clusters Profile page
+## Load Profiles page
 
-This page offers **Administrators** and **Energy Experts** the ability to create new cluster profiles or modify existing ones. The concept behind a cluster profile is to group together multiple load profiles identified by the AI model. If similarities exist between these profiles, Energy Experts, based on their expertise, can simplify and merge the load profiles for better management and analysis.
+This page offers **Administrators** and **Energy Experts** the ability to create new load profiles or modify existing ones. The concept behind a load profile is to group together multiple load profiles identified by the AI model. If similarities exist between these profiles, Energy Experts, based on their expertise, can simplify and merge the load profiles for better management and analysis.
 
-![Clusters Profile page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/ee597e84-fece-4066-a29c-7e8b993cfdd4)
+![Load Profiles page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/ee597e84-fece-4066-a29c-7e8b993cfdd4)
 
-By selecting the desired cluster profile in the drop-down menu **(1)**, users are able to see its description **(3)** where usually the rationale behind grouping the load profiles (clusters) identified by the algorithm is described. Users can expand the clusters areas to preview their load curves. The last section **(4)** of the page includes the suitable recommendation for this cluster profile. Users are able at this stage to use one of the action buttons **(2)** to **remove**, **edit** or **add** a new cluster profile.
+By selecting the desired load profile in the drop-down menu **(1)**, users are able to see its description **(3)** where usually the rationale behind grouping the load profiles (clusters) identified by the algorithm is described. Users can expand the clusters areas to preview their load curves. The last section **(4)** of the page includes the suitable recommendation for this load profile. Users are able at this stage to use one of the action buttons **(2)** to **remove**, **edit** or **add** a new load profile.
 
 ## Edit Cluster page
 
-By clicking the **EDIT** button in the previous, [**"Clusters Profile page"**](#clusters-profile-page), the users are navigated to a new page where they are able to modify the text inputs of the areas related to the cluster profile and its associated recommendation, as illustrated below.
+By clicking the **EDIT** button in the previous, [**"Load Profiles page"**](#clusters-profile-page), the users are navigated to a new page where they are able to modify the text inputs of the areas related to the load profile and its associated recommendation, as illustrated below.
 
 ![Edit Cluster page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/4ad2a6ac-5fc3-4c2a-af15-cfbf514de2cb)
 
 ## Add Cluster page
 
-When users try to create a new cluster profile by using the **ADD NEW** button in the [**"Clusters Profile page"**](#clusters-profile-page), they will be navigated to this page, where the form shown below is displayed. At this point users should choose one of the existing clustering models which will form the basis for this configuration. In this manner, the load profiles (clusters) that are identified by the selected model will be retrieved and be available for selection for this profile.
+When users try to create a new load profile by using the **ADD NEW** button in the [**"Load Profiles page"**](#clusters-profile-page), they will be navigated to this page, where the form shown below is displayed. At this point users should choose one of the existing clustering models which will form the basis for this configuration. In this manner, the load profiles (clusters) that are identified by the selected model will be retrieved and be available for selection for this profile.
 
 ![Add Cluster page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/e5577ffb-69f7-41ce-a93d-df7b6add99d6)
 
 ## Assignments page
 
-This page provides **Administrators** and **Energy Experts** with the ability to view the assignments related to smart meters within the VPP. In this context, an assignment refers to the predicted load profile (cluster) associated with a particular smart meter. It's important to note that a single cluster profile can be comprised of multiple load profiles. As such, the Assignment page presents details about the matched cluster profile determined by the prediction process.
+This page provides **Administrators** and **Energy Experts** with the ability to view the assignments related to smart meters within the VPP. In this context, an assignment refers to the predicted load profile (cluster) associated with a particular smart meter. It's important to note that a single load 
+profile can be comprised of multiple load profiles. As such, the Assignment page presents details about the matched load profile determined by the prediction process.
 
 This page showcases the predictions in a tabular format, with columns including:
 
@@ -83,7 +84,7 @@ This page showcases the predictions in a tabular format, with columns including:
 * The device ID of the smart meter.
 * The category (type) of the smart meter.
 * The predicted load profile (cluster).
-* A short description of the matched cluster profile.
+* A short description of the matched load profile.
 
 ![Assignments page](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/b0aa22f4-586f-4ae8-a202-fa9495f06187)
 
@@ -93,7 +94,7 @@ The details corresponding to an assignment contains:
 
 * ML Model Information
 * Smart Meter's Details
-* Matched Cluster Profile Details
+* Matched Load Profile Details
 
 ![Assignments page details](https://github.com/I-NERGY/FlexDR_frontend/assets/42711392/d8af6dee-ae53-451c-8d9e-8858f5a1092b)
 
